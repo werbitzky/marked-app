@@ -1,0 +1,22 @@
+FROM rust:1.89.0-slim
+
+ENV LC_ALL=C.utf8
+ENV LANG=C.utf8
+
+RUN apt-get update && apt-get install -yy \
+    bash \
+    inotify-tools \
+    curl \
+    build-essential \
+    unzip \
+    git \
+    pkg-config \
+    libssl-dev \
+    npm \
+    vim
+
+RUN curl https://drager.github.io/wasm-pack/installer/init.sh -sSf | bash
+
+WORKDIR /app
+
+CMD ["tail", "-f", "/dev/null"]

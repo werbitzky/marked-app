@@ -1,0 +1,13 @@
+{
+  "name": "rust-prototype",
+  "containerEnv": {
+    "SHELL": "/bin/bash"
+  },
+  "settings": {
+    "terminal.integrated.shell.linux": "/bin/bash"
+  },
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "runServices": ["app"],
+  "workspaceFolder": "/app"
+}

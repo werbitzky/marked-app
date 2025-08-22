@@ -1,0 +1,16 @@
+services:
+    app:
+        # environment:
+        tty: true
+        stdin_open: true
+        build:
+            dockerfile: Dockerfile.dev
+            context: .
+        ports:
+            - 8080:8080
+        volumes:
+            - ./:/app:delegated
+        # uncomment to start container but not the server
+        # command: tail -f /dev/null
+# volumes:
+#
